@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1a1a1a"/>
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- gripper -->
+    <path d="M50 27 L54 22.5 L58.5 24.5 M50 27 L52 32.5 L56.8 33.2" stroke="#f2f1ec" stroke-width="2.6"/>
+    <!-- forearm -->
+    <line x1="34" y1="18" x2="50" y2="27" stroke="#e8833a" stroke-width="6.5"/>
+    <!-- upper arm -->
+    <line x1="22" y1="43" x2="34" y2="18" stroke="#e8833a" stroke-width="8.5"/>
+  </g>
+  <!-- base -->
+  <path d="M15 52 L18 44 H26 L29 52 Z" fill="#c4641f"/>
+  <rect x="10" y="51" width="24" height="5" rx="2" fill="#f2f1ec"/>
+  <!-- joints -->
+  <circle cx="22" cy="43" r="6" fill="#1a1a1a" stroke="#f2f1ec" stroke-width="2.4"/>
+  <circle cx="34" cy="18" r="4.4" fill="#1a1a1a" stroke="#f2f1ec" stroke-width="2"/>
+  <circle cx="50" cy="27" r="3.2" fill="#f2f1ec"/>
+</svg>

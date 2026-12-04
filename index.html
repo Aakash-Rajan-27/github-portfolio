@@ -4,7 +4,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="shortcut icon" type="image/png" href="./images/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="512x512" href="./images/favicon.png" />
+  <link rel="apple-touch-icon" href="./images/favicon.png" />
 
   <title>Aakash Rajan | Mechanical Engineering, IIT Madras</title>
   <meta name="description"
@@ -140,6 +142,8 @@
         <div class="filters" id="projectFilters">
           <button class="filter is-active" data-filter="all">All</button>
           <button class="filter" data-filter="robotics">Robotics &amp; AI</button>
+          <button class="filter" data-filter="networks">Complex Systems</button>
+          <button class="filter" data-filter="mechanical">Mechanical Design</button>
           <button class="filter" data-filter="cfd">CFD &amp; Thermal</button>
           <button class="filter" data-filter="hardware">Hardware</button>
         </div>
@@ -155,17 +159,16 @@
             </div>
             <div class="project__body">
               <h3 class="project__title">Multi-Agent RL for Air Traffic Control</h3>
-              <div class="project__tags"><span class="tag">Ongoing</span><span class="tag">Robotics &amp; AI</span></div>
-              <p class="project__desc">Competition hosted by AI4REALNET & TU Delft. Training cooperative 
-              multi-agent reinforcement learning policies to achieve 
-              decentralized air traffic control. Aiming to improve conflict 
-              resolution and cooperation under dense, dynamic airspace 
-              constraints.
-
-              </p>
+              <div class="project__tags"><span class="tag">2026</span><span class="tag">Robotics &amp; AI</span></div>
+              <p class="project__desc">TSA-SAC, our entry to TU Delft's BlueSky-Gym ATC RL competition:
+                one shared Soft Actor-Critic policy flies every aircraft with heading and speed commands.
+                A sampling-based planner acts as a training-only teacher (DAgger combined with the SAC
+                objective), and 11 checkpoints are weight-averaged into a single network. With no planner
+                or rules at test time it flies 98.2% of 10,000 multi-agent flights clean (85.3% single-agent);
+                an optional light safety filter raises an earlier student to 98.8%.</p>
               <div class="project__links">
                 <a class="pbtn" href="#" target="_blank" rel="noopener" title="Code coming soon">Code</a>
-                <a class="pbtn pbtn--ghost" href="MARL_ATC_Report.pdf" target="_blank" rel="noopener" title="Report">Report</a>
+                <a class="pbtn pbtn--ghost" href="Bluesky_Gym_MARL_Technical_Report.pdf" target="_blank" rel="noopener" title="Report">Report</a>
               </div>
             </div>
           </article>
@@ -178,8 +181,8 @@
               <h3 class="project__title">Geometry-Aware World Models</h3>
               <div class="project__tags"><span class="tag">Ongoing</span><span class="tag">Robotics &amp; AI</span></div>
               <p class="project__desc">Novel closed-loop, geometry-aware modifications for video world models.
-                A memory-retrieval mechanism for WorldPack improved SSIM ~3.5% / LPIPS ~3% over baseline
-                on LoopNav, with RoPE and geometric/semantic attention (using DinoV3) conditioning on the NWM backbone.</p>
+                A memory-retrieval mechanism for WorldPack improved SSIM/LPIPS/PSNR by 20% over baseline
+                on the LoopNav benchmark at 40k training steps, with RoPE and geometric/semantic attention (using DINOv3) conditioning on the NWM backbone.</p>
               <div class="project__links">
                 <a class="pbtn pbtn--ghost" href="Semantic_Grounding_on_Memory_Retrieval_Based_Video_World_Model.pdf" target="_blank" rel="noopener" title="Report">Report</a>
               </div>
@@ -207,6 +210,26 @@
             </div>
           </article>
 
+          <article class="project" data-category="networks">
+            <div class="project__image">
+              <img src="./images/projects/road-network.png" alt="Betweenness maps of the Bengaluru and Chennai road networks" loading="lazy" onerror="this.remove()" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Road Network Graph-Theoretic Analysis</h3>
+              <div class="project__tags"><span class="tag">2026</span><span class="tag">Best Project</span><span class="tag">Complex Systems</span></div>
+              <p class="project__desc">Complex Networks course project (ID5080). Compared the OpenStreetMap
+                road graphs of Bengaluru and Chennai (156k / 69k junctions) on centrality, assortativity,
+                robustness to junction failure, road-closure detours and emergency-service coverage.
+                Built the hub-to-hub bottleneck analysis: effective resistance from a sparse weighted
+                Laplacian, min cuts between hub areas, and corridor conductance via a Fiedler-vector sweep
+                cut. Bengaluru's hubs are linked by over twice as many independent routes (median min cut 21 vs 9).</p>
+              <div class="project__links">
+                <a class="pbtn" href="https://github.com/Aakash-Rajan-27/road-network-graph-theoretic-analysis" target="_blank" rel="noopener" title="Code">Code</a>
+                <a class="pbtn pbtn--ghost" href="id5080_report_final.pdf" target="_blank" rel="noopener" title="Report">Report</a>
+              </div>
+            </div>
+          </article>
+
           <article class="project" data-category="cfd">
             <div class="project__image">
               <img src="./images/projects/Hub-motor.png" alt="Hub-Motor Cooling Jacket" loading="lazy" onerror="this.remove()" />
@@ -219,6 +242,26 @@
                 solver for loop head loss, coupled with multi-phase CFD thermal analysis.</p>
               <div class="project__links">
                 <a class="pbtn pbtn--ghost" href="https://docs.google.com/document/d/1fw0GI1DoW0VWUUShi4i0FEqZZKQVcwdldTgIgu6nK3w/edit?usp=sharing" target="_blank" rel="noopener" title="Report">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="mechanical">
+            <div class="project__image">
+              <!-- Photo: "Harmonic Drive.jpg" by wdwd, Wikimedia Commons, CC BY-SA 4.0 (composited with an arm illustration) -->
+              <img src="./images/projects/harmonic-drive.jpg" alt="Harmonic drive reducer at the shoulder joint of a robot arm" loading="lazy" onerror="this.remove()" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Harmonic Drive Reducer for a Robot Shoulder Joint</h3>
+              <div class="project__tags"><span class="tag">2026</span><span class="tag">Mechanical Design</span></div>
+              <p class="project__desc">Machine Design course project (ME3203). Designed a strain-wave reducer
+                for axis 2 of a 6-DoF ABB IRB 120-class arm: flexspline, wave-generator and output bearings,
+                circular spline, housing, bolted joints and output shaft. From an arm mass&ndash;inertia model
+                and a pick-and-place duty cycle (102 N&middot;m peak, 91.5 N&middot;m cube-mean torque), selected
+                a CSF-25-100 (100:1) unit with a 4,050 h wave-generator bearing L10 life, and designed the
+                flexspline for infinite life (modified Goodman, n<sub>f</sub> = 1.23).</p>
+              <div class="project__links">
+                <a class="pbtn pbtn--ghost" href="Harmonic_Drive_Report_Submission___ME3203.pdf" target="_blank" rel="noopener" title="Report">Report</a>
               </div>
             </div>
           </article>
@@ -297,6 +340,7 @@
 
       <footer class="footer">
         <p>&copy; <span id="year">2026</span> Aakash Rajan.</p>
+        <p class="footer__credit">Harmonic drive photo: <a href="https://commons.wikimedia.org/wiki/File:Harmonic_Drive.jpg" target="_blank" rel="noopener">wdwd</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
       </footer>
 
     </main>
