@@ -142,10 +142,8 @@
         <div class="filters" id="projectFilters">
           <button class="filter is-active" data-filter="all">All</button>
           <button class="filter" data-filter="robotics">Robotics &amp; AI</button>
-          <button class="filter" data-filter="networks">Complex Systems</button>
           <button class="filter" data-filter="mechanical">Mechanical Design</button>
-          <button class="filter" data-filter="cfd">CFD &amp; Thermal</button>
-          <button class="filter" data-filter="hardware">Hardware</button>
+          <button class="filter" data-filter="other">Other</button>
         </div>
 
         <div class="projects" id="projectGrid">
@@ -210,13 +208,13 @@
             </div>
           </article>
 
-          <article class="project" data-category="networks">
+          <article class="project" data-category="other">
             <div class="project__image">
               <img src="./images/projects/road-network.png" alt="Betweenness maps of the Bengaluru and Chennai road networks" loading="lazy" onerror="this.remove()" />
             </div>
             <div class="project__body">
               <h3 class="project__title">Road Network Graph-Theoretic Analysis</h3>
-              <div class="project__tags"><span class="tag">2026</span><span class="tag">Complex Systems</span></div>
+              <div class="project__tags"><span class="tag">2026</span><span class="tag">Other</span></div>
               <p class="project__desc">Complex Networks course project (ID5080). Compared the OpenStreetMap
                 road graphs of Bengaluru and Chennai (156k / 69k junctions) on centrality, assortativity,
                 robustness to junction failure, road-closure detours and emergency-service coverage.
@@ -230,29 +228,13 @@
             </div>
           </article>
 
-          <article class="project" data-category="cfd">
-            <div class="project__image">
-              <img src="./images/projects/Hub-motor.png" alt="Hub-Motor Cooling Jacket" loading="lazy" onerror="this.remove()" />
-            </div>
-            <div class="project__body">
-              <h3 class="project__title">Hub-Motor Cooling Jacket</h3>
-              <div class="project__tags"><span class="tag">2025</span><span class="tag">CFD &amp; Thermal</span></div>
-              <p class="project__desc">Designed a lattice-strut based cooling jacket for an electric hub
-                motor optimizing pressure drop and heat-transfer coefficient. Built a MATLAB iterative
-                solver for loop head loss, coupled with multi-phase CFD thermal analysis.</p>
-              <div class="project__links">
-                <a class="pbtn pbtn--ghost" href="https://docs.google.com/document/d/1fw0GI1DoW0VWUUShi4i0FEqZZKQVcwdldTgIgu6nK3w/edit?usp=sharing" target="_blank" rel="noopener" title="Report">Report</a>
-              </div>
-            </div>
-          </article>
-
           <article class="project" data-category="mechanical">
             <div class="project__image">
               <!-- Photo: "Harmonic Drive.jpg" by wdwd, Wikimedia Commons, CC BY-SA 4.0 (composited with an arm illustration) -->
-              <img src="./images/projects/harmonic-drive.jpg" alt="Harmonic drive reducer at the shoulder joint of a robot arm" loading="lazy" onerror="this.remove()" />
+              <img src="./images/projects/harmonic-drive.jpg" alt="Harmonic drive at the shoulder joint of a robot arm" loading="lazy" onerror="this.remove()" />
             </div>
             <div class="project__body">
-              <h3 class="project__title">Harmonic Drive Reducer for a Robot Shoulder Joint</h3>
+              <h3 class="project__title">Harmonic Drive Design for a Robot Shoulder Joint</h3>
               <div class="project__tags"><span class="tag">2026</span><span class="tag">Mechanical Design</span></div>
               <p class="project__desc">Machine Design course project (ME3203). Designed a strain-wave reducer
                 for axis 2 of a 6-DoF ABB IRB 120-class arm: flexspline, wave-generator and output bearings,
@@ -266,19 +248,36 @@
             </div>
           </article>
 
-          <article class="project" data-category="hardware">
+          <article class="project" data-category="mechanical">
             <div class="project__image">
               <img src="./images/projects/medicine-dispenser.png" alt="Automated Medicine Dispenser" loading="lazy" onerror="this.remove()" />
             </div>
             <div class="project__body">
               <h3 class="project__title">Automated Medicine Dispenser - Course Project</h3>
-              <div class="project__tags"><span class="tag">2026</span><span class="tag">Best in Batch</span></div>
+              <div class="project__tags"><span class="tag">2026</span><span class="tag">Best in Batch</span><span class="tag">Mechanical Design</span></div>
               <p class="project__desc">End-to-end mechatronics course project (ME2400): designed the
                 pipeline, selected and integrated sensors/actuators, built CAD models, assembled the
                 system, and programmed its functionality. Awarded best project in the batch by the
                 former HOD, Prof. Chandramouli.</p>
               <div class="project__links">
                 <a class="pbtn pbtn--ghost" href="https://drive.google.com/file/d/1vDfeEF-HBy8OkTZttm9emznwsS7hD4zc/view?usp=sharing" target="_blank" rel="noopener" title="Report">Report</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project" data-category="mechanical">
+            <div class="project__image">
+              <img src="./images/projects/Hub-motor.png" alt="Hub-Motor Cooling Jacket" loading="lazy" onerror="this.remove()" />
+            </div>
+            <div class="project__body">
+              <h3 class="project__title">Hub-Motor Cooling Jacket</h3>
+              <div class="project__tags"><span class="tag">2025</span><span class="tag">Mechanical Design</span></div>
+              <p class="project__desc">Designed a lattice-strut based cooling jacket for an electric hub
+                motor optimizing pressure drop and heat-transfer coefficient. Built a MATLAB iterative
+                solver for loop head loss, coupled with multi-phase CFD thermal analysis. Iterated design keeping manufacturing
+              constraints in mind and finally LPBF 3d printed a real life prototype. </p>
+              <div class="project__links">
+                <a class="pbtn pbtn--ghost" href="https://docs.google.com/document/d/1fw0GI1DoW0VWUUShi4i0FEqZZKQVcwdldTgIgu6nK3w/edit?usp=sharing" target="_blank" rel="noopener" title="Report">Report</a>
               </div>
             </div>
           </article>
